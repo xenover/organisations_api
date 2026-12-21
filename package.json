@@ -71,5 +71,8 @@
       "prettier --write"
     ],
     "*.{json,md,yml,yaml}": "prettier --write"
+  },
+  "overrides": {
+    "tar": "^8.1.12"
   }
 }
